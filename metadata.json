@@ -1,0 +1,8 @@
+
+{
+  "name": "Sheikh Family Heritage Portal",
+  "description": "A comprehensive digital archive for the Sheikh family of Balidia, Magura, featuring member management, family tree visualization, AI-powered biography generation, and a shared community feed.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
